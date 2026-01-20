@@ -1,2 +1,2 @@
-# MInecraft-remake-versions-archive
+# Minecraft-remake-versions-archive
 a remake of minecraft versions
